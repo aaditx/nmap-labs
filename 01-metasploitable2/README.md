@@ -119,6 +119,12 @@ Display filter: `ip.addr == 192.168.56.101 && tcp`
 
 `-sS` is **half-open** because it never completes the handshake. Defenders can still detect both.
 
+**SYN scan (`-sS`):**
+
+![SYN scan](screenshots/syn-scan.png)
+
+**SYN scan vs connect scan (`-sT`):**
+
 ![SYN scan vs connect scan](screenshots/syn-vs-connect.png)
 
 ## Key findings

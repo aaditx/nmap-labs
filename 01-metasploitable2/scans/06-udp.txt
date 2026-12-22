@@ -1,0 +1,28 @@
+# Nmap 7.991 scan initiated Mon Dec 21 16:51:20 2026 as: /usr/lib/nmap/nmap -n -sU --top-ports 20 --reason -oN scans/06-udp.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up, received arp-response (0.00097s latency).
+
+PORT      STATE         SERVICE      REASON
+53/udp    open          domain       udp-response ttl 64
+67/udp    closed        dhcps        port-unreach ttl 64
+68/udp    open|filtered dhcpc        no-response
+69/udp    open|filtered tftp         no-response
+123/udp   closed        ntp          port-unreach ttl 64
+135/udp   closed        msrpc        port-unreach ttl 64
+137/udp   open          netbios-ns   udp-response ttl 64
+138/udp   open|filtered netbios-dgm  no-response
+139/udp   closed        netbios-ssn  port-unreach ttl 64
+161/udp   closed        snmp         port-unreach ttl 64
+162/udp   closed        snmptrap     port-unreach ttl 64
+445/udp   closed        microsoft-ds port-unreach ttl 64
+500/udp   closed        isakmp       port-unreach ttl 64
+514/udp   closed        syslog       port-unreach ttl 64
+520/udp   closed        route        port-unreach ttl 64
+631/udp   closed        ipp          port-unreach ttl 64
+1434/udp  closed        ms-sql-m     port-unreach ttl 64
+1900/udp  closed        upnp         port-unreach ttl 64
+4500/udp  closed        nat-t-ike    port-unreach ttl 64
+49152/udp closed        unknown      port-unreach ttl 64
+MAC Address: 08:00:27:DA:B8:46 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Dec 21 16:51:36 2026 -- 1 IP address (1 host up) scanned in 16.04 seconds
